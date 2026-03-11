@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Jaswal - PF </title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Paytone+One&display=swap"
+    rel="stylesheet" />
+  <!-- Estils propis -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+  <!-- ══════════════ NAV ══════════════ -->
+  <nav aria-label="Navegació principal">
+    <a href="#hero" class="nav-logo">
+      DISSENY <span class="logo-badge">✦ DAW</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#content">Contingut</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#multimedia">Multimèdia</a></li>
+      <li><a href="#contacte">Contacte</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="hero-text">
+      <span class="hero-badge">✦ Pràctica final · DAW M09</span>
+      <h1 class="hero-title" id="hero-heading">
+        <span class="hl">Rohit</span>
+        <span class="stroke"> Jaswal</span>
+      </h1>
+      <p class="hero-sub">
+        Recopilació totes le pràctiques anteriors. 🎨
+      </p>
+      <div class="hero-btns">
+        <a href="#galeria" class="btn-fill">Veure galeria 🖼️</a>
+        <a href="#contacte" class="btn-ghost">Contactar 👋</a>
+      </div>
+    </div>
+    <div class="hero-shapes" aria-hidden="true">
+      <div class="shape s4"></div>
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+      <div class="shape s5"></div>
+    </div>
+  </section>
+
+  <hr class="wavy-divider" />
+
+  <!-- ══════════════ contingut ══════════════ -->
+  <section id="content" aria-labelledby="about-heading">
+    <div class="inner">
+      <div class="about-grid">
+
+        <div>
+          <h2 class="section-title reveal" id="about-heading">
+            Contingut
+          </h2>
+        </div>
+        <div>
+          <div class="cards-grid reveal" style="transition-delay:.15s">
+            <div class="feat-card">
+              <span class="feat-icon">🖼️</span>
+              <h3>Imatges</h3>
+              <p>PNG (mapa de bits), SVG</p>
+            </div>
+            <div class="feat-card">
+              <span class="feat-icon">🎵</span>
+              <h3>Àudio</h3>
+              <p>MP3, OGG, FLAC, WAV, etc. Edició amb Audacity i integració HTML5.</p>
+            </div>  
+            <div class="feat-card">
+              <span class="feat-icon">🎬</span>
+              <h3>Vídeo</h3>
+              <p>MP4. Integració amb &lt;video&gt; HTML5.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="wavy-divider" />
+
+  <!-- ══════════════ GALERIA ══════════════ -->
+  <section id="galeria" aria-labelledby="galeria-heading">
+    <div class="inner">
+      <span class="chip chip-pink">🖼️ Galeria</span>
+      <h2 class="section-title reveal" id="galeria-heading">Imatges <em>seleccionades</em></h2>
+
+      <!-- Carrousel -->
+      <div class="carousel-wrapper reveal" style="transition-delay:.2s">
+        <div id="mainCarousel" class="carousel slide gallery-carousel" data-bs-ride="carousel"
+          aria-label="Carrousel de galeria">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"
+              aria-label="Diapositiva 1" aria-current="true"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"
+              aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"
+              aria-label="Diapositiva 3"></button>
+            <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"
+              aria-label="Diapositiva 4"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="./imatges/CapturaGraficsPerReplicar.PNG" alt="Codi en pantalla" />
+              <div class="carousel-caption caption-left d-none d-md-block">
+                <span class="carousel-cap-pill">PNG</span>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div
+                style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+                <svg width="200" height="200">
+
+                  <!-- CEL BLAU -->
+                  <rect width="200" height="120" fill="#87CEEB" />
+
+                  <!-- GESPA VERDA -->
+                  <rect y="120" width="200" height="80" fill="#90EE90" />
+
+                  <!-- SOL RODÓ -->
+                  <circle cx="30" cy="30" r="15" fill="yellow" />
+
+                  <!-- CASA BASE -->
+                  <rect x="50" y="80" width="100" height="80" fill="#FFA07A" />
+
+                  <!-- CASA TEULADA -->
+                  <polygon points="50,80 100,20 150,80" fill="#CD853F" />
+
+                  <!-- PORTA -->
+                  <rect x="90" y="120" width="25" height="40" fill="#8B4513" />
+                  <!-- POMO PORTA -->
+                  <circle cx="95" cy="140" r="2" fill="yellow" />
+
+                  <!-- FINESTRES -->
+                  <rect x="60" y="100" width="22" height="20" fill="white" />
+                  <rect x="120" y="100" width="22" height="20" fill="white" />
+                </svg>
+              </div>
+              <div class="carousel-caption caption-left d-none d-md-block">
+                <span class="carousel-cap-pill">SVG</span>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div
+                style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+                <svg width="200" height="200">
+
+                  <rect x="40" y="90" width="120" height="40" fill="red" />
+                  <rect x="70" y="60" width="60" height="30" fill="red" />
+
+                  <rect width="200" height="200" fill="#e0e0e0" />
+
+                  <!-- coche capó -->
+                  <rect x="40" y="45" width="120" height="35" fill="red" />
+
+                  <!-- finestres cotxe -->
+                  <rect x="55" y="55" width="50" height="30" fill="#87ceeb" />
+                  <rect x="110" y="55" width="35" height="30" fill="#87ceeb" />
+
+                  <!-- Cotxe chasis  -->
+                  <rect x="25" y="80" width="150" height="60" fill="red" />
+
+                  <!-- llums cotxwe -->
+                  <rect x="25" y="90" width="15" height="15" fill="yellow" />
+                  <rect x="160" y="90" width="15" height="15" fill="yellow" />
+
+                  <!-- RODES -->
+                  <circle cx="135" cy="135" r="20" fill="#333333" />
+                  <circle cx="65" cy="135" r="20" fill="#333333" />
+
+                  <!-- LLANTES -->
+                  <circle cx="135" cy="135" r="10" fill="#666666" />
+                  <circle cx="65" cy="135" r="10" fill="#666666" />
+                </svg>
+              </div>
+              <div class="carousel-caption caption-left d-none d-md-block">
+                <span class="carousel-cap-pill">SVG</span>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div
+                style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+                <svg width="200" height="200">
+                  <rect width="200" height="200" fill="#f5f5f5" />
+                  <!-- antena pal -->
+                  <rect x="98" y="15" width="4" height="30" fill="#a0a0a0" />
+                  <!-- punta antena -->
+                  <circle cx="100" cy="10" r="5" fill="red" />
+                  <!-- cara -->
+                  <rect x="55" y="35" width="90" height="70" rx="10" fill="#a0a0a0" />
+                  <!-- ulls  -->
+                  <circle cx="85" cy="55" r="10" fill="#00ff00" />
+                  <circle cx="115" cy="55" r="10" fill="#00ff00" />
+                  <!-- iris blanc ull -->
+                  <circle cx="85" cy="55" r="5" fill="white" />
+                  <circle cx="115" cy="55" r="5" fill="white" />
+                  <!-- cos - tronc -->
+                  <rect x="65" y="110" width="70" height="70" fill="#a0a0a0" />
+                  <!-- braços -->
+                  <rect x="30" y="125" width="140" height="10" fill="#a0a0a0" />
+                  <!-- botons colors -->
+                  <circle cx="100" cy="125" r="4" fill="red" />
+                  <circle cx="100" cy="145" r="4" fill="#00ff00" />
+                  <circle cx="100" cy="165" r="4" fill="blue" />
+                </svg>
+              </div>
+
+              <div class="carousel-caption caption-left d-none d-md-block">
+                <span class="carousel-cap-pill">SVG</span>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev"
+            aria-label="Anterior">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next"
+            aria-label="Següent">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mosaic -->
+      <div class="gallery-mosaic reveal" style="transition-delay:.3s" role="list" aria-label="Mosaic d'imatges">
+        <figure class="mosaic-item" role="listitem">
+          <div
+            style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+            <svg width="200" height="200">
+
+              <!-- CEL BLAU -->
+              <rect width="200" height="120" fill="#87CEEB" />
+
+              <!-- GESPA VERDA -->
+              <rect y="120" width="200" height="80" fill="#90EE90" />
+
+              <!-- SOL RODÓ -->
+              <circle cx="30" cy="30" r="15" fill="yellow" />
+
+              <!-- CASA BASE -->
+              <rect x="50" y="80" width="100" height="80" fill="#FFA07A" />
+
+              <!-- CASA TEULADA -->
+              <polygon points="50,80 100,20 150,80" fill="#CD853F" />
+
+              <!-- PORTA -->
+              <rect x="90" y="120" width="25" height="40" fill="#8B4513" />
+              <!-- POMO PORTA -->
+              <circle cx="95" cy="140" r="2" fill="yellow" />
+
+              <!-- FINESTRES -->
+              <rect x="60" y="100" width="22" height="20" fill="white" />
+              <rect x="120" y="100" width="22" height="20" fill="white" />
+            </svg>
+          </div>
+        </figure>
+        <figure class="mosaic-item" role="listitem">
+          <div
+            style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+            <svg width="200" height="200">
+
+              <rect x="40" y="90" width="120" height="40" fill="red" />
+              <rect x="70" y="60" width="60" height="30" fill="red" />
+
+              <rect width="200" height="200" fill="#e0e0e0" />
+
+              <!-- coche capó -->
+              <rect x="40" y="45" width="120" height="35" fill="red" />
+
+              <!-- finestres cotxe -->
+              <rect x="55" y="55" width="50" height="30" fill="#87ceeb" />
+              <rect x="110" y="55" width="35" height="30" fill="#87ceeb" />
+
+              <!-- Cotxe chasis  -->
+              <rect x="25" y="80" width="150" height="60" fill="red" />
+
+              <!-- llums cotxwe -->
+              <rect x="25" y="90" width="15" height="15" fill="yellow" />
+              <rect x="160" y="90" width="15" height="15" fill="yellow" />
+
+              <!-- RODES -->
+              <circle cx="135" cy="135" r="20" fill="#333333" />
+              <circle cx="65" cy="135" r="20" fill="#333333" />
+
+              <!-- LLANTES -->
+              <circle cx="135" cy="135" r="10" fill="#666666" />
+              <circle cx="65" cy="135" r="10" fill="#666666" />
+            </svg>
+          </div>
+        </figure>
+        <figure class="mosaic-item" role="listitem">
+          <div
+            style="display: flex; display: flex !important;  justify-content: center;  align-items: center; margin-top: 100px;">
+            <svg width="200" height="200">
+              <rect width="200" height="200" fill="#f5f5f5" />
+              <!-- antena pal -->
+              <rect x="98" y="15" width="4" height="30" fill="#a0a0a0" />
+              <!-- punta antena -->
+              <circle cx="100" cy="10" r="5" fill="red" />
+              <!-- cara -->
+              <rect x="55" y="35" width="90" height="70" rx="10" fill="#a0a0a0" />
+              <!-- ulls  -->
+              <circle cx="85" cy="55" r="10" fill="#00ff00" />
+              <circle cx="115" cy="55" r="10" fill="#00ff00" />
+              <!-- iris blanc ull -->
+              <circle cx="85" cy="55" r="5" fill="white" />
+              <circle cx="115" cy="55" r="5" fill="white" />
+              <!-- cos - tronc -->
+              <rect x="65" y="110" width="70" height="70" fill="#a0a0a0" />
+              <!-- braços -->
+              <rect x="30" y="125" width="140" height="10" fill="#a0a0a0" />
+              <!-- botons colors -->
+              <circle cx="100" cy="125" r="4" fill="red" />
+              <circle cx="100" cy="145" r="4" fill="#00ff00" />
+              <circle cx="100" cy="165" r="4" fill="blue" />
+            </svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <hr class="wavy-divider" />
+
+  <!-- ══════════════ MULTIMEDIA ══════════════ -->
+  <section id="multimedia" aria-labelledby="multimedia-heading">
+    <div class="inner">
+      <span class="chip chip-orange">🎬 Multimèdia</span>
+      <h2 class="section-title reveal" id="multimedia-heading">Àudio &amp; <em>Vídeo</em></h2>
+      <p class="section-desc reveal" style="transition-delay:.1s; margin-bottom:2.5rem">
+        Integració HTML5 nativa: controls de reproducció, volum, velocitat i mute. 🎧
+      </p>
+
+      <div class="row g-4 changes">
+
+        <!-- Vídeo HTML5 -->
+        <div class="col-md-7">
+          <article class="media-card mc-pink reveal">
+            <p class="media-tag t-pink">
+              <i class="bi bi-camera-video-fill" aria-hidden="true"></i>
+              Vídeo · HTML5 &lt;video&gt;
+            </p>
+            <video controls preload="metadata">
+              <source src="./videos/shortGuerraMongolia.mp4" type="video/mp4" />
+            </video>
+            <p class="media-note">🎞️ Format MP4 · Reproductor HTML5 natiu</p>
+          </article>
+        </div>
+
+        <!-- Àudio MP3 -->
+        <div class="col-md-5 d-flex flex-column gap-3 audioDiv">
+          <div class="audios3">
+          <article class="audio-card media-card mc-purple reveal" style="transition-delay:.1s">
+            <p class="media-tag t-purple">
+              <i class="bi bi-music-note-beamed" aria-hidden="true"></i>
+              Àudio MP3 - ESTÉREO
+            </p>
+            <audio src="./audio/mp3Estereo.mp3" aria-label="Pista d'àudio MP3">
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+          <!-- Àudio OGG -->
+          <article class="audio-card media-card mc-cyan reveal" style="transition-delay:.2s">
+            <p class="media-tag t-cyan">
+              <i class="bi bi-waveform" aria-hidden="true"></i>
+              Àudio MP3 - MONO
+            </p>
+            <audio aria-label="Pista d'àudio OGG">
+              <source src="./audio/mp3Mono.mp3" type="audio/ogg" />
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+          <article class="audio-card media-card mc-purple reveal" style="transition-delay:.2s">
+            <p class="media-tag t-purple">
+              <i class="bi bi-waveform" aria-hidden="true"></i>
+              Àudio WAV
+            </p>
+            <audio aria-label="Pista d'àudio OGG">
+              <source src="./audio/wavSample.wav" type="audio/ogg" />
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+          </div>
+
+          <div class="audios3">
+
+          <article class="audio-card media-card mc-cyan reveal" style="transition-delay:.2s">
+            <p class="media-tag t-cyan">
+              <i class="bi bi-waveform" aria-hidden="true"></i>
+              OGG
+            </p>
+            <audio aria-label="Pista d'àudio OGG">
+              <source src="./audio/ogg.ogg" type="audio/ogg" />
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+
+          <article class="audio-card media-card mc-purple reveal" style="transition-delay:.2s">
+            <p class="media-tag t-purple">
+              <i class="bi bi-waveform" aria-hidden="true"></i>
+              FLAC (16 bits)
+            </p>
+            <audio aria-label="Pista d'àudio OGG">
+              <source src="./audio/flac16bits.flac" type="audio/ogg" />
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+
+          <article class="audio-card media-card mc-cyan reveal" style="transition-delay:.2s">
+            <p class="media-tag t-cyan">
+              <i class="bi bi-waveform" aria-hidden="true"></i>
+              FLAC (24 bits)
+            </p>
+            <audio aria-label="Pista d'àudio OGG">
+              <source src="./audio/flac24bits.flac" type="audio/ogg" />
+            </audio>
+            <div class="audio-controls">
+              <button class="ctrl-btn play" onclick="playAudio(this)">▶ Play</button>
+              <button class="ctrl-btn pause" onclick="pauseAudio(this)">⏸ Pause</button>
+              <button class="ctrl-btn vol" onclick="volumeUp(this)">🔊 Vol +</button>
+              <button class="ctrl-btn vol" onclick="volumeDown(this)">🔉 Vol -</button>
+              <button class="ctrl-btn speed" onclick="speedUp(this)">⏩ Vel +</button>
+              <button class="ctrl-btn speed" onclick="speedDown(this)">⏪ Vel -</button>
+              <button class="ctrl-btn mute" onclick="muteToggle(this)">🔊 Mute</button>
+            </div>
+          </article>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="wavy-divider" />
+
+  <!-- ══════════════ CONTACTE ══════════════ -->
+  <section id="contacte" aria-labelledby="contacte-heading">
+    <div class="inner">
+      <div class="contact-grid">
+
+        <div>
+          <span class="chip chip-green">✉️ Contacte</span>
+          <h2 class="section-title reveal" id="contacte-heading">Parlem<br><em>avui!</em></h2>
+          <p class="section-desc reveal" style="transition-delay:.1s">
+            Tens un projecte, una pregunta o vols col·laborar?
+            Envia'm un missatge i t'escriuré aviat. 😊
+          </p>
+          <div class="contact-deco reveal" style="transition-delay:.15s">💬</div>
+          <nav class="social-pills reveal" style="transition-delay:.2s" aria-label="Xarxes socials">
+            <a href="https://github.com/midudev" class="social-pill sp-gh" aria-label="GitHub">🐙 GitHub</a>
+            <a href="www.linkedin.com/in/midudev?originalSubdomain=es" class="social-pill sp-li" aria-label="LinkedIn">💼 LinkedIn</a>
+            <a href="https://www.instagram.com/leomessi/" class="social-pill sp-ig" aria-label="Instagram">📸 Instagram</a>
+          </nav>
+        </div>
+
+        <div class="form-card reveal" style="transition-delay:.15s">
+          <form id="contactForm" novalidate aria-label="Formulari de contacte">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="field-group">
+                  <label class="field-label" for="nom">Nom 👤</label>
+                  <input class="field-input" type="text" id="nom" name="nom" placeholder="El teu nom" required
+                    autocomplete="name" />
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="field-group">
+                  <label class="field-label" for="email">Correu ✉️</label>
+                  <input class="field-input" type="email" id="email" name="email" placeholder="correu@exemple.com"
+                    required autocomplete="email" />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="field-group">
+                  <label class="field-label" for="assumpte">Assumpte 💬</label>
+                  <input class="field-input" type="text" id="assumpte" name="assumpte"
+                    placeholder="Sobre què vols parlar?" required />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="field-group">
+                  <label class="field-label" for="missatge">Missatge 📝</label>
+                  <textarea class="field-input" id="missatge" name="missatge" rows="4"
+                    placeholder="Descriu el teu projecte o consulta..." required></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-submit">
+                  Enviar missatge 🚀
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <span class="footer-logo">DISSENY <span>✦</span></span>
+    <p>© 2026 Rohit · CFGS DAW · M09 Pràctica Final AV2</p>
+    <nav class="footer-icons" aria-label="Xarxes socials al peu de pàgina">
+      <a href="https://github.com/midudev" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="www.linkedin.com/in/midudev?originalSubdomain=es" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://www.instagram.com/leomessi/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    </nav>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JS propi -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
